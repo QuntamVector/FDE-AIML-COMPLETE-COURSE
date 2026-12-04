@@ -1,7 +1,7 @@
 boto3
 duckdb
 streamlit
-python-dotevn
+python-dotenv
 pydantic
 langchain
 langchain-core
