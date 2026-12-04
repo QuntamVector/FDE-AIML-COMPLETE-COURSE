@@ -1,0 +1,9 @@
+boto3
+duckdb
+streamlit
+python-dotevn
+pydantic
+langchain
+langchain-core
+langchain-openai
+langgraph
