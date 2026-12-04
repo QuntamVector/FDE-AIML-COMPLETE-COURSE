@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gmail Sample - Resignation Acceptance</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #f6f8fc;
+    color: #202124;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.gmail {
+    max-width: 1500px;
+    margin: auto;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.topbar {
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 25px;
+    color: #5f6368;
+    font-weight: bold;
+}
+
+.search {
+    background: #f1f3f4;
+    padding: 14px 25px;
+    border-radius: 30px;
+    width: 55%;
+    color: #5f6368;
+}
+
+.toolbar {
+    padding: 18px 30px;
+    border-bottom: 1px solid #eee;
+    color: #5f6368;
+    word-spacing: 20px;
+}
+
+.subject {
+    padding: 25px 85px 10px;
+    font-size: 22px;
+}
+
+.email {
+    display: flex;
+    gap: 18px;
+    padding: 25px 35px;
+    border-bottom: 1px solid #ddd;
+}
+
+.avatar {
+    min-width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #1a73e8;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.hr-avatar {
+    background: #8430b8;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+.email-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.sender {
+    font-size: 14px;
+}
+
+.sender strong {
+    font-size: 15px;
+}
+
+.address, .recipient, .date {
+    color: #5f6368;
+    font-size: 12px;
+}
+
+.recipient {
+    margin-top: 5px;
+}
+
+.date {
+    white-space: nowrap;
+}
+
+.message {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.message p {
+    margin: 0 0 12px;
+}
+
+.message strong {
+    font-weight: bold;
+}
+
+.message a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.sample {
+    position: absolute;
+    right: 55px;
+    top: 190px;
+    color: #d93025;
+    border: 4px solid #d93025;
+    padding: 5px 15px;
+    font-size: 25px;
+    font-weight: bold;
+    transform: rotate(-10deg);
+    opacity: .85;
+    letter-spacing: 2px;
+    pointer-events: none;
+}
+
+.gmail {
+    position: relative;
+}
+
+.buttons {
+    padding: 25px 85px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.buttons button {
+    background: white;
+    border: 1px solid #dadce0;
+    border-radius: 25px;
+    padding: 10px 18px;
+    color: #444;
+    cursor: pointer;
+}
+
+.disclaimer {
+    text-align: center;
+    color: #777;
+    font-size: 11px;
+    padding: 0 15px 20px;
+}
+
+@media(max-width: 700px) {
+    body {
+        padding: 0;
+    }
+
+    .gmail {
+        border-radius: 0;
+    }
+
+    .search {
+        width: 55%;
+    }
+
+    .subject {
+        padding: 20px;
+    }
+
+    .email {
+        padding: 20px 15px;
+        gap: 12px;
+    }
+
+    .email-header {
+        display: block;
+    }
+
+    .date {
+        margin-top: 8px;
+    }
+
+    .message {
+        font-size: 13px;
+    }
+
+    .sample {
+        top: 150px;
+        right: 15px;
+        font-size: 16px;
+    }
+
+    .buttons {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="gmail">
+
+    <div class="topbar">
+        <div class="logo">✉ Gmail</div>
+        <div class="search">⌕ &nbsp; Search mail</div>
+        <div>⚙ &nbsp; ⋮ &nbsp; P</div>
+    </div>
+
+    <div class="toolbar">
+        ‹　▣　ⓘ　▤　✉　◷　✓　▱　⋮
+    </div>
+
+    <div class="subject">
+        Resignation – Prajna
+    </div>
+
+    <div class="sample">SAMPLE</div>
+
+    <!-- FIRST EMAIL: RESIGNATION -->
+
+    <section class="email">
+
+        <div class="avatar">P</div>
+
+        <div class="content">
+
+            <div class="email-header">
+                <div class="sender">
+                    <strong>Prajna</strong>
+                    <span class="address">
+                        &lt;prajna@sight6.net&gt;
+                    </span>
+                    <div class="recipient">to HR</div>
+                </div>
+
+                <div class="date">
+                    Oct 1, 2026, 5:38 PM　☆　↶
+                </div>
+            </div>
+
+            <div class="message">
+
+                <p>Dear HR Team,</p>
+
+                <p>I hope you are doing well.</p>
+
+                <p>
+                    I am writing to formally submit my resignation
+                    from my position at
+                    <strong>Sightsier Innovation Private Limited.</strong>
+                    This was not an easy decision, as my time here has
+                    been valuable both professionally and personally.
+                </p>
+
+                <p>
+                    I am grateful for the opportunities, guidance,
+                    and support I have received during my tenure.
+                    Working with the team has helped me grow, and
+                    I sincerely appreciate the trust and learning
+                    experiences.
+                </p>
+
+                <p>
+                    Considering this transition, I kindly request
+                    your support for an early relieving on or before
+                    <strong>30 November 2026</strong>, if possible.
+                    I will ensure a smooth handover of my
+                    responsibilities and provide the necessary
+                    support during the transition.
+                </p>
+
+                <p>
+                    Please let me know the next steps in the
+                    resignation and clearance process.
+                </p>
+
+                <p>
+                    Thank you for your support and understanding.
+                </p>
+
+                <p>
+                    Thanks and regards,<br>
+                    Prajna<br>
+                    Sightsier Innovation Private Limited
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECOND EMAIL: FOLLOW-UP -->
+
+    <section class="email">
+
+        <div class="avatar">P</div>
+
+        <div class="content">
+
+            <div class="email-header">
+                <div class="sender">
+                    <strong>Prajna</strong>
+                    <span class="address">
+                        &lt;prajna@sight6.net&gt;
+                    </span>
+                    <div class="recipient">to HR</div>
+                </div>
+
+                <div class="date">
+                    Oct 15, 2026, 4:02 PM　☆　↶
+                </div>
+            </div>
+
+            <div class="message">
+
+                <p>Dear HR Team,</p>
+
+                <p>
+                    I am writing to follow up on my resignation
+                    email submitted on
+                    <strong>1 October 2026</strong>
+                    regarding my resignation from
+                    Sightsier Innovation Private Limited.
+                </p>
+
+                <p>
+                    I would appreciate your formal acknowledgement
+                    and confirmation of my resignation and last
+                    working day. I remain committed to completing
+                    the handover and supporting a smooth transition.
+                </p>
+
+                <p>
+                    Thank you for your time and support.
+                </p>
+
+                <p>
+                    Thanks and regards,<br>
+                    Prajna<br>
+                    Sightsier Innovation Private Limited
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- THIRD EMAIL: HR ACCEPTANCE -->
+
+    <section class="email">
+
+        <div class="avatar hr-avatar">HR</div>
+
+        <div class="content">
+
+            <div class="email-header">
+                <div class="sender">
+                    <strong>HR @ SightseerInnovations</strong>
+                    <div class="address">
+                        &lt;hr@sight6.net&gt;,
+                        &lt;komalinair@sight6.net&gt;
+                    </div>
+                    <div class="recipient">to Prajna</div>
+                </div>
+
+                <div class="date">
+                    Oct 16, 2026, 11:15 AM　☆　↶
+                </div>
+            </div>
+
+            <div class="message">
+
+                <p>Dear Prajna,</p>
+
+                <p>
+                    Thank you for your resignation email dated
+                    <strong>1 October 2026</strong> and your
+                    follow-up email dated
+                    <strong>15 October 2026</strong>.
+                    We acknowledge receipt of your resignation
+                    from Sightsier Innovation Private Limited.
+                </p>
+
+                <p>
+                    We hereby confirm that your resignation has
+                    been accepted by HR, and your
+                    <strong>
+                        last working day (LWD) will be
+                        30 November 2026.
+                    </strong>
+                    Your relieving and clearance process will
+                    be initiated accordingly.
+                </p>
+
+                <p>
+                    Please coordinate with your reporting manager
+                    and the HR team to complete the required
+                    handover and exit formalities before your
+                    last working day.
+                </p>
+
+                <p>
+                    Thank you for your contributions. We wish
+                    you the very best in your future endeavours.
+                </p>
+
+                <p>
+                    Regards,<br>
+                    HR Team<br>
+                    Sightsier Innovation Private Limited<br>
+                    <a href="mailto:hr@sight6.net">hr@sight6.net</a><br>
+                    <a href="mailto:komalinair@sight6.net">
+                        komalinair@sight6.net
+                    </a>
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="buttons">
+        <button>↶ &nbsp; Reply</button>
+        <button>↶ &nbsp; Reply all</button>
+        <button>↗ &nbsp; Forward</button>
+        <button>☺</button>
+        <button>▢ &nbsp; Share in chat</button>
+    </div>
+
+    <div class="disclaimer">
+        Illustrative SAMPLE only – not an actual email
+        or HR-issued confirmation.
+    </div>
+
+</div>
+
+</body>
+</html>
